@@ -1,11 +1,89 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <title>Física ENEM</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas | Aulas de Física para o ENEM</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 1.5rem 2rem;
+      text-align: center;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      margin-top: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1, h2 {
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #003366;
+      color: white;
+      margin-top: 2rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 10px 20px;
+      background-color: #0066cc;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .btn:hover {
+      background-color: #005bb5;
+    }
+  </style>
 </head>
 <body>
-    <h1>Bem-vindo ao site de Física para o ENEM!</h1>
-    <p>Em breve, mais conteúdos aqui.</p>
+
+  <header>
+    <h1>Lucas - Aulas Particulares de Física para o ENEM</h1>
+    <p>Aprenda Física de forma clara, prática e focada no ENEM!</p>
+  </header>
+
+  <section>
+    <h2>Sobre mim</h2>
+    <p>Sou Lucas, estudante da USP e apaixonado por ensinar Física. Minhas aulas são personalizadas e voltadas para quem deseja conquistar uma ótima nota no ENEM.</p>
+
+    <h2>O que ofereço</h2>
+    <ul>
+      <li>Explicações didáticas com foco em resolução de exercícios</li>
+      <li>Material de apoio incluso</li>
+      <li>Correções de provas anteriores</li>
+      <li>Acompanhamento individual</li>
+    </ul>
+
+    <h2>Entre em contato</h2>
+    <p>Tem interesse em aulas ou quer tirar dúvidas? Me envie um e-mail:</p>
+    <a href="mailto:lucasmduart@usp.br" class="btn">Enviar e-mail</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Lucas - Aulas de Física para o ENEM</p>
+  </footer>
+
 </body>
 </html>
